@@ -1,9 +1,11 @@
-# Olá, eu sou o Josef!
+# Oi, eu sou o Josef!
 
-Sou estudante de Engenharia de Software na Universidade de Brasília (UnB). Atualmente estou no terceiro semestre.
+Sou estudante de Engenharia de Software na Universidade de Brasília (UnB). Atualmente estou no quarto semestre.
 
 ### 📚 O que estou estudando no momento:
-* **Estruturas de Dados em C:** Implementando listas, pilhas e resolvendo problemas no MOJ.
+* **Algoritmos em grafos:** Implementando grafos em C++ e resolvendo problemas no MOJ/CodeForces.
+* **Compiladores**: utilizando Flex e Bison para alterar de uma determinada linguagem para outra.
+* **Fundamentos de Arquiterura de Computadores**: portas lógicas e Assembly.
 * **Inglês:** Praticando escrita e conversação.
 
 ### 🛠️ Tecnologias e Ferramentas:
