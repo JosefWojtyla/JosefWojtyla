@@ -19,3 +19,4 @@ Sou estudante de Engenharia de Software na Universidade de Brasília (UnB). Atua
 ### 📈 Principais Projetos:
 * [Projeto Unidade Básica de Saúde](https://github.com/JosefWojtyla/tcc-ubs.git): Desenvolvi um sistema web completo para uma Unidade Básica de Saúde como TCC do meu curso técnico em Informática.
 * [Chat bot - Ouvidoria](https://github.com/JosefWojtyla/ouvidoria-iza-df.git): Participante da 1ª edição (Jan/2026), desenvolvendo um chat bot para facilitar o acesso à ouvidoria.
+* [FIFA - Team hub](https://github.com/FIFATeamHub/fifa_team_hub): Projeto desenvolvido pelo meu grupo do Makers 2026.1
