@@ -35,7 +35,6 @@ class Josef:
         "Flex e Bison, e estudando portas lógicas e Assembly."
     )
 
-    motto = "Sempre aprendendo, sempre construindo."
 ```
 
 <br/>
