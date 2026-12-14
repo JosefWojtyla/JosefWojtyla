@@ -2,7 +2,7 @@
 
 **Engenharia de Software @ UnB · Desenvolvimento Backend, Banco de Dados & Algoritmos**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josef-wojtyla-barros-de-souza-43a62a430/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josef-wojtyla)
 [![Email](https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:barros.josef6002@gmail.com)
 
 ---
